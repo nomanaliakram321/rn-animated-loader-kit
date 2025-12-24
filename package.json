@@ -1,0 +1,54 @@
+{
+  "name": "rn-animated-loader-kit",
+  "version": "1.0.0",
+  "description": "A collection of 20 beautiful loading animations for React Native",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "react-native": "src/index.tsx",
+  "scripts": {
+    "test": "jest",
+    "typescript": "tsc --noEmit",
+    "lint": "eslint \"**/*.{js,ts,tsx}\"",
+    "prepare": "tsc",
+    "release": "release-it"
+  },
+  "keywords": [
+    "react-native",
+    "loading",
+    "loader",
+    "spinner",
+    "animation",
+    "loading-animation",
+    "animated-loader"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/rn-animated-loader-kit.git"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/rn-animated-loader-kit/issues"
+  },
+  "homepage": "https://github.com/yourusername/rn-animated-loader-kit#readme",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.72.0",
+    "react": "^18.2.0",
+    "react-native": "^0.72.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "lib/**/*.js",
+    "lib/**/*.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
+}

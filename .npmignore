@@ -1,0 +1,44 @@
+# Exclude Dart/Flutter files
+*.dart
+pubspec.yaml
+analysis_options.yaml
+example/
+
+# Exclude test files
+test/
+**/__tests__/
+**/__mocks__/
+**/__fixtures__/
+
+# Exclude development files
+.git/
+.github/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Exclude OS files
+.DS_Store
+Thumbs.db
+
+# Exclude config files
+tsconfig.json
+.eslintrc*
+.prettierrc*
+
+# Exclude documentation that's not needed in package
+PROJECT_STRUCTURE.md
+QUICK_START.md
+ANIMATIONS_LIST.md
+
+# Exclude logs
+*.log
+
+# Keep only what's needed
+!src/
+!lib/
+!README.md
+!LICENSE
+!CHANGELOG.md
